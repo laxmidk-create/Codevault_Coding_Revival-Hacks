@@ -1,0 +1,373 @@
+
+.active-recall {
+  padding: 28px;
+  color: #e8edf7;
+  background: #111827;
+  border: 1px solid #26344a;
+  border-radius: 14px;
+}
+
+.recall-heading {
+  margin-bottom: 24px;
+}
+
+.recall-eyebrow {
+  color: #60a5fa;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.recall-heading h2 {
+  margin: 10px 0;
+  font-size: 29px;
+  font-weight: 750;
+}
+
+.recall-heading h2 span {
+  color: #60a5fa;
+}
+
+.recall-heading p,
+.recall-results-heading p {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.recall-source {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  padding: 17px;
+  margin-bottom: 22px;
+  border: 1px solid #30435f;
+  border-radius: 10px;
+  background: #17243a;
+}
+
+.recall-source > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.recall-source-label {
+  color: #8da5c5;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.recall-language {
+  padding: 6px 11px;
+  border-radius: 6px;
+  background: #1e3a5f;
+  color: #93c5fd;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.recall-settings {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.recall-settings label,
+.recall-answer-label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  color: #9fb1c9;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.recall-settings select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #34445c;
+  border-radius: 8px;
+  background: #1b293e;
+  color: #e8edf7;
+  font-size: 13px;
+}
+
+.recall-generate {
+  width: 100%;
+  margin-top: 22px;
+  padding: 14px;
+  border: 1px solid #60a5fa;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 13px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.recall-generate:hover {
+  background: #1d4ed8;
+}
+
+.recall-generate:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.recall-error {
+  margin-top: 18px;
+  padding: 13px;
+  border: 1px solid #7f3434;
+  border-radius: 8px;
+  background: #321e27;
+  color: #fca5a5;
+  font-size: 13px;
+}
+
+.recall-results {
+  margin-top: 30px;
+}
+
+.recall-results-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.recall-results-heading h3 {
+  margin: 7px 0;
+  font-size: 20px;
+}
+
+.recall-count {
+  padding: 7px 10px;
+  border: 1px solid #34445c;
+  border-radius: 6px;
+  color: #93c5fd;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.recall-question-card {
+  margin-bottom: 17px;
+  padding: 20px;
+  border: 1px solid #2d405a;
+  border-radius: 11px;
+  background: #17243a;
+}
+
+.recall-question-top {
+  display: flex;
+  justify-content: space-between;
+  color: #60a5fa;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.recall-question-card h4 {
+  margin: 17px 0 20px;
+  color: #edf4ff;
+  font-size: 15px;
+  line-height: 1.7;
+  font-weight: 600;
+}
+
+.recall-answer-label {
+  margin-bottom: 9px;
+}
+
+.recall-question-card textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 95px;
+  padding: 13px;
+  border: 1px solid #354761;
+  border-radius: 8px;
+  outline: none;
+  background: #101b2d;
+  color: #e8edf7;
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.6;
+  resize: vertical;
+}
+
+.recall-question-card textarea:focus {
+  border-color: #60a5fa;
+}
+
+.recall-question-card textarea::placeholder {
+  color: #71829a;
+}
+
+.recall-reveal {
+  margin-top: 13px;
+  padding: 10px 14px;
+  border: 1px solid #3b82f6;
+  border-radius: 7px;
+  background: #1e3a5f;
+  color: #bfdbfe;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.recall-reveal:hover {
+  background: #254b78;
+}
+
+.recall-solution {
+  display: grid;
+  gap: 12px;
+  margin-top: 17px;
+}
+
+.recall-solution-block {
+  padding: 15px;
+  border-left: 3px solid #3b82f6;
+  border-radius: 5px;
+  background: #101b2d;
+}
+
+.recall-solution-block span {
+  color: #60a5fa;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.recall-solution-block p {
+  margin: 9px 0 0;
+  color: #d5deec;
+  font-size: 13px;
+  line-height: 1.8;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 750px) {
+  .recall-settings {
+    grid-template-columns: 1fr;
+  }
+
+  .active-recall {
+    padding: 17px;
+  }
+}
+
+/* AI ANSWER EVALUATION */
+
+.recall-evaluate {
+  width: 100%;
+  margin-top: 12px;
+  padding: 13px 18px;
+  border: 1px solid #2563eb;
+  border-radius: 9px;
+  background: #1d4ed8;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.recall-evaluate:hover:not(:disabled) {
+  background: #2563eb;
+  transform: translateY(-1px);
+}
+
+.recall-evaluate:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.recall-evaluation {
+  margin-top: 18px;
+  padding: 20px;
+  border: 1px solid #29476d;
+  border-radius: 12px;
+  background: #101e33;
+  color: #e2e8f0;
+}
+
+.recall-evaluation-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.recall-evaluation-header h4 {
+  margin: 7px 0 0;
+  color: #60a5fa;
+  font-size: 20px;
+}
+
+.recall-score {
+  padding: 10px 15px;
+  border: 1px solid #2563eb;
+  border-radius: 10px;
+  background: #172e50;
+  white-space: nowrap;
+}
+
+.recall-score strong {
+  color: #60a5fa;
+  font-size: 28px;
+}
+
+.recall-score span {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.recall-evaluation-feedback {
+  line-height: 1.7;
+  color: #cbd5e1;
+}
+
+.recall-feedback-block {
+  margin-top: 17px;
+  padding-top: 14px;
+  border-top: 1px solid #29405d;
+}
+
+.recall-feedback-block > span {
+  color: #60a5fa;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1px;
+}
+
+.recall-feedback-block p,
+.recall-feedback-block li {
+  color: #dbeafe;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.recall-feedback-block ul {
+  padding-left: 20px;
+  margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+  .recall-evaluation {
+    padding: 14px;
+  }
+
+  .recall-evaluation-header {
+    align-items: flex-start;
+  }
+
+  .recall-score strong {
+    font-size: 22px;
+  }
+}
